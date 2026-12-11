@@ -213,3 +213,4 @@ try{onyeshaBeiAdmin();onyeshaMalipoAdmin()}catch(e){}
 </script>
 </body>
 </html>
+<script>try{var _oldSet=localStorage.setItem.bind(localStorage);localStorage.setItem=function(k,v){_oldSet(k,v);try{if(window.FB)window.FB.ref('forus/'+k).set(v);}catch(e){}};if(window.FB){window.FB.ref('forus').on('value',function(s){var d=s.val()||{};Object.keys(d).forEach(function(k){try{localStorage.setItem(k,d[k])}catch(e){}});if(window.onyesha)window.onyesha();});}}catch(e){}</script>
